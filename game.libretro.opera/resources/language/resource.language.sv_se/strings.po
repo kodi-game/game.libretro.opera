@@ -33,10 +33,6 @@ msgctxt "#30002"
 msgid "Font (rom2)"
 msgstr "Teckensnitt (rom2)"
 
-msgctxt "#30003"
-msgid "CPU Overclock"
-msgstr "CPU-överklockning"
-
 msgctxt "#30005"
 msgid "VDLP Pixel Format"
 msgstr "VDLP-bildpunktsformat"
@@ -257,10 +253,6 @@ msgctxt "#30065"
 msgid "Advanced"
 msgstr "Avancerat"
 
-msgctxt "#30066"
-msgid "Increase clock speed of the emulated 3DO's 12.5MHz ARM60 CPU. Dramatically improves frame rates in many games, but increases performance requirements and in some cases has no effect (or may cause glitches)."
-msgstr "Öka klockfrekvensen för den emulerade 3DO:ns ARM60-CPU på 12,5 MHz. Förbättrar bildfrekvensen kraftigt i många spel, men ökar prestandakraven och har i vissa fall ingen effekt (eller kan orsaka fel)."
-
 msgctxt "#30068"
 msgid "2MB DRAM; 1MB VRAM (stock)"
 msgstr "2 MB DRAM; 1 MB VRAM (standard)"
@@ -388,6 +380,14 @@ msgstr "Opera Boot (system)"
 msgctxt "#30099"
 msgid "Select the amount of DRAM and VRAM the system has. Intended for compatible homebrew; non-stock capacities require compatible BIOS and software. Changes take effect at core start/restart. !EXPERIMENTAL!"
 msgstr "Välj mängden DRAM och VRAM som systemet har. Avsedd för kompatibel homebrew; kapaciteter som avviker från standard kräver kompatibelt BIOS och programvara. Ändringarna gäller vid start eller omstart av kärnan. !EXPERIMENTELLT!"
+
+#~ msgctxt "#30003"
+#~ msgid "CPU Overclock"
+#~ msgstr "CPU-överklockning"
+
+#~ msgctxt "#30066"
+#~ msgid "Increase clock speed of the emulated 3DO's 12.5MHz ARM60 CPU. Dramatically improves frame rates in many games, but increases performance requirements and in some cases has no effect (or may cause glitches)."
+#~ msgstr "Öka klockfrekvensen för den emulerade 3DO:ns ARM60-CPU på 12,5 MHz. Förbättrar bildfrekvensen kraftigt i många spel, men ökar prestandakraven och har i vissa fall ingen effekt (eller kan orsaka fel)."
 
 #, fuzzy
 #~ msgctxt "#30015"

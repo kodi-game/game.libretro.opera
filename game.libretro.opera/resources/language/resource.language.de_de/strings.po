@@ -33,10 +33,6 @@ msgctxt "#30002"
 msgid "Font (rom2)"
 msgstr "Schriftart (ROM2)"
 
-msgctxt "#30003"
-msgid "CPU Overclock"
-msgstr "CPU-Übertaktung"
-
 msgctxt "#30005"
 msgid "VDLP Pixel Format"
 msgstr "VDLP-Pixelformat"
@@ -257,10 +253,6 @@ msgctxt "#30065"
 msgid "Advanced"
 msgstr ""
 
-msgctxt "#30066"
-msgid "Increase clock speed of the emulated 3DO's 12.5MHz ARM60 CPU. Dramatically improves frame rates in many games, but increases performance requirements and in some cases has no effect (or may cause glitches)."
-msgstr ""
-
 msgctxt "#30068"
 msgid "2MB DRAM; 1MB VRAM (stock)"
 msgstr ""
@@ -388,6 +380,14 @@ msgstr ""
 msgctxt "#30099"
 msgid "Select the amount of DRAM and VRAM the system has. Intended for compatible homebrew; non-stock capacities require compatible BIOS and software. Changes take effect at core start/restart. !EXPERIMENTAL!"
 msgstr ""
+
+#~ msgctxt "#30003"
+#~ msgid "CPU Overclock"
+#~ msgstr "CPU-Übertaktung"
+
+#~ msgctxt "#30066"
+#~ msgid "Increase clock speed of the emulated 3DO's 12.5MHz ARM60 CPU. Dramatically improves frame rates in many games, but increases performance requirements and in some cases has no effect (or may cause glitches)."
+#~ msgstr ""
 
 #~ msgctxt "#30015"
 #~ msgid "Timing Hack 3 (Dinopark Tycoon)"

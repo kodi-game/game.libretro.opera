@@ -186,25 +186,40 @@
 		</category>
 		<category id="advanced" label="30065">
 			<group id="1">
-				<setting id="opera_cpu_overclock" type="string" label="30003" help="30066">
+				<setting id="opera_cpu_overclock" type="string" label="30100" help="30101">
 					<level>0</level>
 					<default>1.0x (12.50Mhz)</default>
 					<constraints>
 						<options>
-							<option>0.5x ( 6.25Mhz)</option>
-							<option>0.6x ( 7.50Mhz)</option>
-							<option>0.7x ( 8.75Mhz)</option>
-							<option>0.8x (10.00Mhz)</option>
-							<option>0.9x (11.25Mhz)</option>
-							<option>1.0x (12.50Mhz)</option>
-							<option>1.1x (13.75Mhz)</option>
-							<option>1.2x (15.00Mhz)</option>
-							<option>1.5x (18.75Mhz)</option>
-							<option>1.6x (20.00Mhz)</option>
-							<option>1.8x (22.50Mhz)</option>
-							<option>2.0x (25.00Mhz)</option>
-							<option>3.0x (37.50Mhz)</option>
-							<option>4.0x (50.00Mhz)</option>
+							<option label="30102">0.5x ( 6.25Mhz)</option>
+							<option label="30103">0.6x ( 7.50Mhz)</option>
+							<option label="30104">0.7x ( 8.75Mhz)</option>
+							<option label="30105">0.8x (10.00Mhz)</option>
+							<option label="30106">0.9x (11.25Mhz)</option>
+							<option label="30107">1.0x (12.50Mhz)</option>
+							<option label="30108">1.1x (13.75Mhz)</option>
+							<option label="30109">1.2x (15.00Mhz)</option>
+							<option label="30110">1.5x (18.75Mhz)</option>
+							<option label="30111">1.6x (20.00Mhz)</option>
+							<option label="30112">1.8x (22.50Mhz)</option>
+							<option label="30113">2.0x (25.00Mhz)</option>
+							<option label="30114">3.0x (37.50Mhz)</option>
+							<option label="30115">4.0x (50.00Mhz)</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
+				<setting id="opera_cel_speed" type="string" label="30116" help="30117">
+					<level>0</level>
+					<default>1x</default>
+					<constraints>
+						<options>
+							<option label="30118">1x</option>
+							<option label="30120">1.5x</option>
+							<option label="30121">2x</option>
+							<option label="30122">3x</option>
+							<option label="30123">4x</option>
+							<option label="30119">unlimited</option>
 						</options>
 					</constraints>
 					<control type="list" format="string" />

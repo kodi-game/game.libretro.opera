@@ -33,10 +33,6 @@ msgctxt "#30002"
 msgid "Font (rom2)"
 msgstr "Шрифт (rom2)"
 
-msgctxt "#30003"
-msgid "CPU Overclock"
-msgstr "Разгон ЦП"
-
 msgctxt "#30005"
 msgid "VDLP Pixel Format"
 msgstr "Формат пикселей VDLP"
@@ -257,10 +253,6 @@ msgctxt "#30065"
 msgid "Advanced"
 msgstr "Дополнительно"
 
-msgctxt "#30066"
-msgid "Increase clock speed of the emulated 3DO's 12.5MHz ARM60 CPU. Dramatically improves frame rates in many games, but increases performance requirements and in some cases has no effect (or may cause glitches)."
-msgstr "Увеличить тактовую частоту эмулируемого ЦП ARM60 12,5 МГц консоли 3DO. Значительно повышает частоту кадров во многих играх, но увеличивает требования к производительности и в некоторых случаях не даёт эффекта (или может вызвать сбои)."
-
 msgctxt "#30068"
 msgid "2MB DRAM; 1MB VRAM (stock)"
 msgstr "2 МБ DRAM; 1 МБ VRAM (штатные)"
@@ -388,6 +380,14 @@ msgstr "Opera Boot (System)"
 msgctxt "#30099"
 msgid "Select the amount of DRAM and VRAM the system has. Intended for compatible homebrew; non-stock capacities require compatible BIOS and software. Changes take effect at core start/restart. !EXPERIMENTAL!"
 msgstr "Выберите объём DRAM и VRAM системы. Предназначено для совместимых homebrew; нештатные объёмы требуют совместимых BIOS и программного обеспечения. Изменения вступают в силу при запуске/перезапуске ядра. !EXPERIMENTAL!"
+
+#~ msgctxt "#30003"
+#~ msgid "CPU Overclock"
+#~ msgstr "Разгон ЦП"
+
+#~ msgctxt "#30066"
+#~ msgid "Increase clock speed of the emulated 3DO's 12.5MHz ARM60 CPU. Dramatically improves frame rates in many games, but increases performance requirements and in some cases has no effect (or may cause glitches)."
+#~ msgstr "Увеличить тактовую частоту эмулируемого ЦП ARM60 12,5 МГц консоли 3DO. Значительно повышает частоту кадров во многих играх, но увеличивает требования к производительности и в некоторых случаях не даёт эффекта (или может вызвать сбои)."
 
 #~ msgctxt "#30026"
 #~ msgid "Select system BIOS. Only ROMS present in the system directory are listed. Changes take affect at core start/restart."
