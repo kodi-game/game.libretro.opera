@@ -97,6 +97,10 @@ msgctxt "#30025"
 msgid "System"
 msgstr "Sistema"
 
+msgctxt "#30026"
+msgid "Select system BIOS. Only ROMS present in the system directory are listed. Changes take affect at core start/restart."
+msgstr ""
+
 msgctxt "#30027"
 msgid "Panasonic FZ-1 (U)"
 msgstr "Panasonic FZ-1 (U)"
@@ -253,6 +257,10 @@ msgctxt "#30065"
 msgid "Advanced"
 msgstr "Avanzato"
 
+msgctxt "#30067"
+msgid "Select the amount of DRAM and VRAM the system has. Only useful for homebrew and non-stock values may cause issues with some official software. Changes take affect at core start/restart. !EXPERIMENTAL!"
+msgstr ""
+
 msgctxt "#30068"
 msgid "2MB DRAM; 1MB VRAM (stock)"
 msgstr "2MB DRAM; 1MB VRAM (standard)"
@@ -380,6 +388,102 @@ msgstr "Avvio Opera (sistema)"
 msgctxt "#30099"
 msgid "Select the amount of DRAM and VRAM the system has. Intended for compatible homebrew; non-stock capacities require compatible BIOS and software. Changes take effect at core start/restart. !EXPERIMENTAL!"
 msgstr "Seleziona la quantità di DRAM e VRAM del sistema. Pensata per gli homebrew compatibili; le capacità non standard richiedono BIOS e software compatibili. Le modifiche hanno effetto all'avvio/riavvio del core. !SPERIMENTALE!"
+
+msgctxt "#30100"
+msgid "System Overclock"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Overclock the emulated 3DO system: the 12.5MHz ARM60 CPU, memory bus, CEL engine and CLIO timers together. Audio, video and CD timing stay fixed. Improves frame rates in many games. Portfolio calibrates its timers when the game boots: change this before starting a game, or timers will run fast. Crash 'n Burn's OS cannot calibrate above 1.8x."
+msgstr ""
+
+msgctxt "#30102"
+msgid "0.5x (CPU 6.25 MHz, bus 12.5 MHz)"
+msgstr ""
+
+msgctxt "#30103"
+msgid "0.6x (CPU 7.5 MHz, bus 15 MHz)"
+msgstr ""
+
+msgctxt "#30104"
+msgid "0.7x (CPU 8.75 MHz, bus 17.5 MHz)"
+msgstr ""
+
+msgctxt "#30105"
+msgid "0.8x (CPU 10 MHz, bus 20 MHz)"
+msgstr ""
+
+msgctxt "#30106"
+msgid "0.9x (CPU 11.25 MHz, bus 22.5 MHz)"
+msgstr ""
+
+msgctxt "#30107"
+msgid "1.0x (CPU 12.5 MHz, bus 25 MHz, stock)"
+msgstr ""
+
+msgctxt "#30108"
+msgid "1.1x (CPU 13.75 MHz, bus 27.5 MHz)"
+msgstr ""
+
+msgctxt "#30109"
+msgid "1.2x (CPU 15 MHz, bus 30 MHz)"
+msgstr ""
+
+msgctxt "#30110"
+msgid "1.5x (CPU 18.75 MHz, bus 37.5 MHz)"
+msgstr ""
+
+msgctxt "#30111"
+msgid "1.6x (CPU 20 MHz, bus 40 MHz)"
+msgstr ""
+
+msgctxt "#30112"
+msgid "1.8x (CPU 22.5 MHz, bus 45 MHz)"
+msgstr ""
+
+msgctxt "#30113"
+msgid "2.0x (CPU 25 MHz, bus 50 MHz)"
+msgstr ""
+
+msgctxt "#30114"
+msgid "3.0x (CPU 37.5 MHz, bus 75 MHz)"
+msgstr ""
+
+msgctxt "#30115"
+msgid "4.0x (CPU 50 MHz, bus 100 MHz)"
+msgstr ""
+
+msgctxt "#30116"
+msgid "CEL Engine Speed"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Speed up the CEL (sprite) engine beyond the system clock. Above 1x is not accurate but can raise frame rates in drawing-bound games. 'Unlimited' draws each CEL list instantly, as cores before October 2026 did."
+msgstr ""
+
+msgctxt "#30118"
+msgid "1x (stock)"
+msgstr ""
+
+msgctxt "#30119"
+msgid "Unlimited"
+msgstr ""
+
+msgctxt "#30120"
+msgid "1.5x"
+msgstr ""
+
+msgctxt "#30121"
+msgid "2x"
+msgstr ""
+
+msgctxt "#30122"
+msgid "3x"
+msgstr ""
+
+msgctxt "#30123"
+msgid "4x"
+msgstr ""
 
 #~ msgctxt "#30003"
 #~ msgid "CPU Overclock"
