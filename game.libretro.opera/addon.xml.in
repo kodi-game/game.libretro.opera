@@ -43,7 +43,7 @@
 		<description lang="ga">Déanann Opera aithris ar chóras físchluichí il-imreora idirghníomhach 3DO ó 1993, ar a fhuaimnítear 3-D-Ó.[CR][CR]Is forc de 4DO é Opera, atá bunaithe ar an gcód foinse FreeDO.</description>
 		<description lang="it_IT">Opera emula il sistema videoludico 3DO Interactive Multiplayer del 1993, pronunciato 3-D-Oh.[CR][CR]Opera è un fork di 4DO, basato sul codice sorgente di FreeDO.</description>
 		<description lang="ru_RU">Opera эмулирует видеоигровую систему 3DO Interactive Multiplayer 1993 года, произносится как «3-D-O».[CR][CR]Opera — это форк 4DO, который основан на исходном коде FreeDO.</description>
-		<description lang="sv_SE">Opera emulerar 3DO Interactive Multiplayer-videospelsystemet från 1993, uttalas 3-D-Oh.[CR][CR]Opera är en fork av 4DO, som är baserad på FreeDO-källkoden.</description>
+		<description lang="sv_SE">Opera emulerar 3DO Interactive Multiplayer-videospelsystemet från 1993, uttalas 3-D-Oh.[CR][CR]Opera är en förgrening av 4DO, som är baserad på FreeDO-källkoden.</description>
 		<description lang="zh_CN">Opera 模拟了 3DO 交互式多人视频游戏系统，通常简称为 3DO。[CR][CR]Opera 是 4DO 的一个分支，它基于 FreeDO 源代码。</description>
 	</extension>
 </addon>
